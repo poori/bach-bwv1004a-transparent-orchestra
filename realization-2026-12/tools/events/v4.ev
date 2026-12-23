@@ -1,0 +1,1144 @@
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 OverrideProperty
+X 0/1 PropertySet
+X 0/1 OverrideProperty
+N 0/1 1/2 0,1,0 ()
+X 1/2 BarCheckEvent
+N 1/2 1/4 0,1,0 ()
+N 3/4 1/2 0,0,1/2 ()
+X 5/4 BarCheckEvent
+N 5/4 1/4 0,1,0 ()
+N 3/2 1/2 -1,6,-1/2 ()
+X 2/1 BarCheckEvent
+N 2/1 1/4 -1,4,0 ()
+N 9/4 1/4 -1,5,0 ()
+N 5/2 1/4 0,0,1/2 ()
+X 11/4 BarCheckEvent
+N 11/4 1/8 0,1,0 ()
+S 23/8 1/8
+N 3/1 1/2 0,1,0 ()
+X 7/2 BarCheckEvent
+N 7/2 1/4 0,1,0 ()
+N 15/4 1/2 0,0,1/2 ()
+X 17/4 BarCheckEvent
+N 17/4 1/4 0,1,0 ()
+N 9/2 1/2 -1,6,-1/2 ()
+X 5/1 BarCheckEvent
+N 5/1 1/4 -1,4,0 ()
+N 21/4 3/16 -1,5,0 ()
+S 87/16 1/16
+S 11/2 1/4
+X 23/4 BarCheckEvent
+N 23/4 3/16 0,1,0 (BeamEvent-1)
+N 95/16 1/16 0,2,0 (BeamEvent1)
+N 6/1 3/16 0,3,0 (BeamEvent-1)
+N 99/16 1/32 0,4,0 ()
+N 199/32 1/32 0,5,0 (BeamEvent1)
+N 25/4 3/16 0,6,-1/2 (BeamEvent-1)
+N 103/16 1/16 0,5,0 (BeamEvent1)
+X 13/2 BarCheckEvent
+N 13/2 1/8 0,1,0 ()
+R 53/8 1/8
+N 27/4 1/8 0,0,1/2 ()
+R 55/8 1/8
+S 7/1 1/4
+X 29/4 BarCheckEvent
+N 29/4 1/8 0,1,0 ()
+R 59/8 1/8
+N 15/2 1/8 -1,6,-1/2 ()
+R 61/8 1/8
+R 31/4 3/16
+N 127/16 1/16 -1,4,0 ()
+X 8/1 BarCheckEvent
+N 8/1 1/8 -1,5,0 ()
+R 65/8 1/8
+R 33/4 1/4
+R 17/2 3/16
+N 139/16 1/16 -1,5,0 ()
+X 35/4 BarCheckEvent
+N 35/4 1/8 0,1,0 ()
+S 71/8 1/8
+S 9/1 1/2
+X 19/2 BarCheckEvent
+N 19/2 1/8 0,1,0 ()
+R 77/8 1/8
+N 39/4 1/8 0,0,1/2 ()
+R 79/8 1/8
+S 10/1 1/4
+X 41/4 BarCheckEvent
+N 41/4 1/8 0,1,0 ()
+R 83/8 1/8
+N 21/2 1/8 -1,6,-1/2 ()
+R 85/8 1/8
+R 43/4 3/16
+N 175/16 1/16 -1,6,-1/2 ()
+X 11/1 BarCheckEvent
+N 11/1 3/16 -1,5,0 (BeamEvent-1)
+N 179/16 1/16 -1,4,0 (BeamEvent1)
+N 45/4 1/2 -1,5,0 ()
+X 47/4 BarCheckEvent
+N 47/4 1/8 0,1,0 ()
+S 95/8 1/8
+S 12/1 1/4
+R 49/4 3/16
+N 199/16 1/16 1,1,0 ()
+X 25/2 BarCheckEvent
+N 25/2 1/4 1,0,1/2 ()
+N 51/4 1/4 1,0,0 ()
+R 13/1 3/16
+N 211/16 1/16 1,0,0 ()
+X 53/4 BarCheckEvent
+N 53/4 1/4 0,6,0 ()
+N 27/2 1/4 0,6,-1/2 ()
+R 55/4 3/16
+N 223/16 1/16 0,6,-1/2 ()
+X 14/1 BarCheckEvent
+N 14/1 3/16 0,5,0 (BeamEvent-1)
+N 227/16 1/16 0,6,0 (BeamEvent1)
+N 57/4 3/16 1,0,1/2 (BeamEvent-1)
+N 231/16 1/16 1,1,0 (BeamEvent1)
+N 29/2 3/16 1,2,0 (BeamEvent-1)
+N 235/16 1/16 1,0,1/2 (BeamEvent1)
+X 59/4 BarCheckEvent
+N 59/4 3/16 1,1,0 ()
+S 239/16 1/2
+N 247/16 1/16 1,1,0 ()
+X 31/2 BarCheckEvent
+N 31/2 1/4 1,0,1/2 ()
+N 63/4 1/4 1,0,0 ()
+R 16/1 1/8
+R 129/8 1/16
+N 259/16 1/16 1,0,0 ()
+X 65/4 BarCheckEvent
+N 65/4 1/4 0,6,0 ()
+N 33/2 1/4 0,6,-1/2 ()
+R 67/4 1/8
+R 135/8 1/16
+N 271/16 1/16 0,4,1/2 ()
+X 17/1 BarCheckEvent
+N 17/1 1/4 0,5,0 ()
+N 69/4 1/4 0,5,0 ()
+R 35/2 1/8
+R 141/8 1/16
+N 283/16 1/16 -1,5,0 ()
+X 71/4 BarCheckEvent
+N 71/4 1/8 0,1,0 ()
+S 143/8 1/8
+S 18/1 1/2
+X 37/2 BarCheckEvent
+N 37/2 1/8 0,1,0 ()
+S 149/8 1/8
+S 75/4 1/2
+X 77/4 BarCheckEvent
+N 77/4 1/8 0,1,0 ()
+S 155/8 1/8
+S 39/2 1/2
+X 20/1 BarCheckEvent
+S 20/1 1/8
+N 161/8 1/8 -1,4,0 ()
+N 81/4 1/16 -1,5,0 ()
+S 325/16 3/16
+S 41/2 1/4
+X 83/4 BarCheckEvent
+N 83/4 1/16 0,1,0 ()
+S 333/16 1/16
+S 167/8 1/8
+S 21/1 1/2
+X 43/2 BarCheckEvent
+S 43/2 3/4
+X 89/4 BarCheckEvent
+S 89/4 3/4
+X 23/1 BarCheckEvent
+S 23/1 3/4
+X 95/4 BarCheckEvent
+S 95/4 3/4
+X 49/2 BarCheckEvent
+S 49/2 3/4
+X 101/4 BarCheckEvent
+S 101/4 3/4
+X 26/1 BarCheckEvent
+S 26/1 3/4
+X 107/4 BarCheckEvent
+S 107/4 3/4
+X 55/2 BarCheckEvent
+S 55/2 3/4
+X 113/4 BarCheckEvent
+S 113/4 3/4
+X 29/1 BarCheckEvent
+S 29/1 3/4
+X 119/4 BarCheckEvent
+S 119/4 3/4
+X 61/2 BarCheckEvent
+S 61/2 3/4
+X 125/4 BarCheckEvent
+S 125/4 3/4
+X 32/1 BarCheckEvent
+S 32/1 3/4
+X 131/4 BarCheckEvent
+S 131/4 3/4
+X 67/2 BarCheckEvent
+S 67/2 3/4
+X 137/4 BarCheckEvent
+S 137/4 3/4
+X 35/1 BarCheckEvent
+S 35/1 3/4
+X 143/4 BarCheckEvent
+S 143/4 3/4
+X 73/2 BarCheckEvent
+S 73/2 3/4
+X 149/4 BarCheckEvent
+S 149/4 3/4
+X 38/1 BarCheckEvent
+S 38/1 3/4
+X 155/4 BarCheckEvent
+S 155/4 3/4
+X 79/2 BarCheckEvent
+S 79/2 3/4
+X 161/4 BarCheckEvent
+S 161/4 3/4
+X 41/1 BarCheckEvent
+S 41/1 3/4
+X 167/4 BarCheckEvent
+N 167/4 1/8 1,1,0 (BeamEvent-1)
+N 335/8 1/8 0,5,0 (BeamEvent1)
+N 42/1 1/8 0,1,0 (BeamEvent-1)
+N 337/8 1/8 1,1,0 (BeamEvent1)
+N 169/4 1/16 0,6,-1/2 (BeamEvent-1 SlurEvent-1)
+N 677/16 1/16 0,5,0 ()
+N 339/8 1/16 0,6,-1/2 (SlurEvent1)
+N 679/16 1/16 0,4,0 (BeamEvent1)
+X 85/2 BarCheckEvent
+N 85/2 1/8 1,0,0 (BeamEvent-1)
+N 341/8 1/8 0,4,0 (BeamEvent1)
+N 171/4 1/8 0,0,0 (BeamEvent-1)
+N 343/8 1/8 1,0,0 (BeamEvent1)
+N 43/1 1/16 0,5,0 (BeamEvent-1 SlurEvent-1)
+N 689/16 1/16 0,4,0 ()
+N 345/8 1/16 0,5,0 (SlurEvent1)
+N 691/16 1/16 0,3,0 (BeamEvent1)
+X 173/4 BarCheckEvent
+N 173/4 1/8 0,6,-1/2 (BeamEvent-1)
+N 347/8 1/8 0,3,0 (BeamEvent1)
+N 87/2 1/8 -1,6,-1/2 (BeamEvent-1)
+N 349/8 1/8 0,6,-1/2 (BeamEvent1)
+N 175/4 1/16 0,4,0 (BeamEvent-1 SlurEvent-1)
+N 701/16 1/16 0,3,0 ()
+N 351/8 1/16 0,4,0 (SlurEvent1)
+N 703/16 1/16 0,2,0 (BeamEvent1)
+X 44/1 BarCheckEvent
+N 44/1 1/16 0,3,0 (BeamEvent-1 SlurEvent-1)
+N 705/16 1/16 0,2,0 (SlurEvent1)
+N 353/8 1/16 0,3,0 (SlurEvent-1)
+N 707/16 1/16 0,1,0 (SlurEvent1 BeamEvent1)
+N 177/4 1/8 -1,5,0 ()
+S 355/8 1/8
+S 89/2 1/4
+X 179/4 BarCheckEvent
+N 179/4 1/16 1,1,0 (BeamEvent-1 SlurEvent-1)
+N 717/16 1/16 1,0,1/2 ()
+N 359/8 1/16 1,1,0 (SlurEvent1)
+N 719/16 1/16 0,5,0 (BeamEvent1)
+N 45/1 1/16 0,3,0 (BeamEvent-1 SlurEvent-1)
+N 721/16 1/16 0,2,0 ()
+N 361/8 1/16 0,3,0 (SlurEvent1)
+N 723/16 1/16 0,1,0 (BeamEvent1)
+N 181/4 1/16 -1,6,-1/2 (BeamEvent-1)
+N 725/16 1/16 0,4,0 ()
+N 363/8 1/16 1,1,0 ()
+N 727/16 1/16 1,6,-1/2 (BeamEvent1)
+X 91/2 BarCheckEvent
+N 91/2 1/16 1,0,0 (BeamEvent-1 SlurEvent-1)
+N 729/16 1/16 0,6,0 ()
+N 365/8 1/16 1,0,0 (SlurEvent1)
+N 731/16 1/16 0,4,0 (BeamEvent1)
+N 183/4 1/16 0,2,0 (BeamEvent-1 SlurEvent-1)
+N 733/16 1/16 0,1,0 ()
+N 367/8 1/16 0,2,0 (SlurEvent1)
+N 735/16 1/16 0,0,0 (BeamEvent1)
+N 46/1 1/16 -1,5,0 (BeamEvent-1)
+N 737/16 1/16 0,3,0 ()
+N 369/8 1/16 1,0,0 ()
+N 739/16 1/16 1,5,0 (BeamEvent1)
+X 185/4 BarCheckEvent
+N 185/4 1/16 0,3,0 (BeamEvent-1 SlurEvent-1)
+N 741/16 1/16 0,2,-1/2 (SlurEvent1)
+N 371/8 1/16 0,3,0 (SlurEvent-1)
+N 743/16 1/16 0,1,0 (SlurEvent1 BeamEvent1)
+N 93/2 1/16 0,1,0 (BeamEvent-1 SlurEvent-1)
+N 745/16 1/16 0,0,0 (SlurEvent1)
+N 373/8 1/16 0,1,0 (SlurEvent-1)
+N 747/16 1/16 -1,6,-1/2 (SlurEvent1 BeamEvent1)
+S 187/4 1/4
+X 47/1 BarCheckEvent
+S 47/1 3/4
+X 191/4 BarCheckEvent
+N 191/4 1/16 0,1,0 ()
+S 765/16 1/16
+S 383/8 1/8
+S 48/1 1/2
+X 97/2 BarCheckEvent
+N 97/2 1/16 0,0,0 ()
+S 777/16 1/16
+S 389/8 1/8
+S 195/4 1/2
+X 197/4 BarCheckEvent
+N 197/4 1/16 -1,6,-1/2 ()
+S 789/16 1/16
+S 395/8 1/8
+S 99/2 1/2
+X 50/1 BarCheckEvent
+S 50/1 3/4
+X 203/4 BarCheckEvent
+S 203/4 3/4
+X 103/2 BarCheckEvent
+S 103/2 3/4
+X 209/4 BarCheckEvent
+S 209/4 3/4
+X 53/1 BarCheckEvent
+S 53/1 3/4
+X 215/4 BarCheckEvent
+S 215/4 3/4
+X 109/2 BarCheckEvent
+S 109/2 3/4
+X 221/4 BarCheckEvent
+S 221/4 3/4
+X 56/1 BarCheckEvent
+S 56/1 3/4
+X 227/4 BarCheckEvent
+S 227/4 3/4
+X 115/2 BarCheckEvent
+S 115/2 3/4
+X 233/4 BarCheckEvent
+S 233/4 3/4
+X 59/1 BarCheckEvent
+S 59/1 3/4
+X 239/4 BarCheckEvent
+S 239/4 3/4
+X 121/2 BarCheckEvent
+S 121/2 3/4
+X 245/4 BarCheckEvent
+S 245/4 3/4
+X 62/1 BarCheckEvent
+S 62/1 3/4
+X 251/4 BarCheckEvent
+S 251/4 3/4
+X 127/2 BarCheckEvent
+S 127/2 3/4
+X 257/4 BarCheckEvent
+S 257/4 3/4
+X 65/1 BarCheckEvent
+S 65/1 3/4
+X 263/4 BarCheckEvent
+S 263/4 1/4
+N 66/1 1/2 0,1,0 ()
+X 133/2 BarCheckEvent
+N 133/2 1/2 0,1,0 ()
+N 67/1 1/4 0,2,0 ()
+X 269/4 BarCheckEvent
+N 269/4 1/2 0,1,0 ()
+N 271/4 1/4 0,1,0 ()
+X 68/1 BarCheckEvent
+N 68/1 1/2 -1,4,0 ()
+N 137/2 1/4 -1,5,0 ()
+X 275/4 BarCheckEvent
+N 275/4 1/4 0,1,0 ()
+N 69/1 1/4 -1,5,0 ()
+N 277/4 1/4 -1,6,-1/2 ()
+X 139/2 BarCheckEvent
+N 139/2 1/4 0,0,0 ()
+N 279/4 1/4 -1,6,-1/2 ()
+N 70/1 1/4 -1,5,0 ()
+X 281/4 BarCheckEvent
+N 281/4 1/4 -1,6,-1/2 ()
+N 141/2 1/4 -1,5,0 ()
+N 283/4 1/4 -1,4,0 ()
+X 71/1 BarCheckEvent
+N 71/1 3/4 -1,5,0 ()
+X 287/4 BarCheckEvent
+N 287/4 3/4 0,1,0 ()
+X 145/2 BarCheckEvent
+N 145/2 3/4 0,1,0 ()
+X 293/4 BarCheckEvent
+N 293/4 1/4 0,1,0 ()
+N 147/2 1/4 0,2,0 ()
+N 295/4 1/4 0,3,0 ()
+X 74/1 BarCheckEvent
+N 74/1 1/4 0,4,0 ()
+N 297/4 1/2 0,5,0 ()
+X 299/4 BarCheckEvent
+N 299/4 3/4 0,1,0 ()
+X 151/2 BarCheckEvent
+N 151/2 3/4 0,1,0 ()
+X 305/4 BarCheckEvent
+N 305/4 1/2 0,1,0 ()
+N 307/4 1/4 0,0,1/2 ()
+X 77/1 BarCheckEvent
+N 77/1 1/4 0,1,0 ()
+N 309/4 1/2 -1,5,0 ()
+X 311/4 BarCheckEvent
+N 311/4 1/4 0,1,0 ()
+N 78/1 1/4 0,1,0 ()
+N 313/4 1/4 0,1,0 ()
+X 157/2 BarCheckEvent
+N 157/2 1/2 -1,4,0 ()
+N 79/1 1/4 -1,5,0 ()
+X 317/4 BarCheckEvent
+N 317/4 1/2 -1,6,-1/2 ()
+N 319/4 1/4 -1,6,-1/2 ()
+X 80/1 BarCheckEvent
+N 80/1 1/4 -1,5,0 ()
+N 321/4 1/2 -1,5,0 ()
+X 323/4 BarCheckEvent
+N 323/4 1/4 0,1,0 ()
+N 81/1 1/2 0,1,0 ()
+X 163/2 BarCheckEvent
+N 163/2 1/4 0,1,0 ()
+N 327/4 1/4 0,1,0 ()
+N 82/1 1/4 0,2,0 ()
+X 329/4 BarCheckEvent
+N 329/4 1/4 0,3,0 ()
+N 165/2 1/4 0,3,1/2 ()
+N 331/4 1/4 0,4,0 ()
+X 83/1 BarCheckEvent
+N 83/1 1/4 0,4,1/2 ()
+N 333/4 1/2 0,5,0 ()
+X 335/4 BarCheckEvent
+N 335/4 1/4 0,1,0 ()
+N 84/1 1/4 0,6,-1/2 ()
+N 337/4 1/4 0,5,0 ()
+X 169/2 BarCheckEvent
+N 169/2 1/4 0,4,1/2 ()
+N 339/4 1/4 0,5,0 ()
+N 85/1 1/4 0,4,0 ()
+X 341/4 BarCheckEvent
+N 341/4 1/4 0,3,1/2 ()
+N 171/2 1/4 0,4,0 ()
+N 343/4 1/4 0,3,0 ()
+X 86/1 BarCheckEvent
+N 86/1 1/4 0,2,0 ()
+N 345/4 1/4 0,3,0 ()
+N 173/2 1/4 0,2,0 ()
+X 347/4 BarCheckEvent
+N 347/4 1/4 0,1,0 ()
+N 87/1 1/4 -1,5,0 ()
+N 349/4 1/4 -1,6,0 ()
+X 175/2 BarCheckEvent
+N 175/2 1/4 0,0,0 ()
+N 351/4 1/4 -1,4,0 ()
+N 88/1 1/4 -1,5,0 ()
+X 353/4 BarCheckEvent
+N 353/4 1/4 -1,6,-1/2 ()
+N 177/2 1/4 -1,6,-1/2 ()
+N 355/4 1/4 -1,5,0 ()
+X 89/1 BarCheckEvent
+N 89/1 1/4 -1,4,1/2 ()
+N 357/4 1/2 -1,5,0 ()
+X 359/4 BarCheckEvent
+S 359/4 3/4
+X 181/2 BarCheckEvent
+S 181/2 3/4
+X 365/4 BarCheckEvent
+S 365/4 3/4
+X 92/1 BarCheckEvent
+S 92/1 3/4
+X 371/4 BarCheckEvent
+S 371/4 3/4
+X 187/2 BarCheckEvent
+N 187/2 1/4 0,1,0 ()
+N 375/4 1/2 0,0,1/2 ()
+X 377/4 BarCheckEvent
+N 377/4 1/4 0,1,0 ()
+N 189/2 1/2 -1,6,-1/2 ()
+X 95/1 BarCheckEvent
+N 95/1 1/4 -1,4,0 ()
+N 381/4 1/4 -1,5,0 ()
+N 191/2 1/4 -1,5,0 ()
+X 383/4 BarCheckEvent
+N 383/4 1/4 0,1,0 ()
+N 96/1 1/4 0,1,0 ()
+N 385/4 1/8 0,0,0 (BeamEvent-1)
+N 771/8 1/8 1,3,0 (BeamEvent1)
+X 193/2 BarCheckEvent
+N 193/2 1/4 -1,6,0 ()
+N 387/4 1/4 0,0,0 ()
+N 97/1 1/8 -1,6,-1/2 (BeamEvent-1)
+N 777/8 1/8 1,2,-1/2 (BeamEvent1)
+X 389/4 BarCheckEvent
+N 389/4 1/4 -1,5,0 ()
+N 195/2 1/4 -1,6,-1/2 ()
+N 391/4 1/8 -1,5,0 (BeamEvent-1)
+N 783/8 1/8 1,1,0 (BeamEvent1)
+X 98/1 BarCheckEvent
+N 98/1 1/8 -1,4,1/2 (BeamEvent-1)
+N 785/8 1/8 1,1,0 (BeamEvent1)
+N 393/4 1/2 -1,5,0 ()
+X 395/4 BarCheckEvent
+X 395/4 KeyChangeEvent
+N 395/4 1/4 0,1,0 ()
+N 99/1 1/2 0,1,0 ()
+X 199/2 BarCheckEvent
+N 199/2 1/4 0,0,1/2 ()
+N 399/4 1/2 -1,5,0 ()
+X 401/4 BarCheckEvent
+N 401/4 1/4 -1,6,0 ()
+N 201/2 1/2 -1,4,0 ()
+X 101/1 BarCheckEvent
+N 101/1 1/4 -1,5,0 ()
+N 405/4 1/2 0,0,1/2 ()
+X 407/4 BarCheckEvent
+N 407/4 1/4 0,1,0 ()
+N 102/1 3/8 0,1,0 ()
+N 819/8 1/8 0,1,0 ()
+X 205/2 BarCheckEvent
+N 205/2 1/8 0,0,1/2 (BeamEvent-1)
+N 821/8 1/8 -1,6,0 (BeamEvent1)
+N 411/4 3/8 -1,5,0 ()
+N 825/8 1/8 -1,5,0 ()
+X 413/4 BarCheckEvent
+N 413/4 1/8 -1,6,0 (BeamEvent-1)
+N 827/8 1/8 -1,5,0 (BeamEvent1)
+N 207/2 3/8 -1,4,0 ()
+N 831/8 1/8 -1,4,0 ()
+X 104/1 BarCheckEvent
+N 104/1 1/4 -1,5,0 ()
+N 417/4 1/2 -1,5,0 ()
+X 419/4 BarCheckEvent
+N 419/4 1/4 0,1,0 ()
+N 105/1 3/8 0,1,0 ()
+N 843/8 1/8 0,1,0 ()
+X 211/2 BarCheckEvent
+N 211/2 1/4 0,0,1/2 ()
+N 423/4 3/8 -1,5,0 ()
+N 849/8 1/8 -1,5,0 ()
+X 425/4 BarCheckEvent
+N 425/4 1/4 -1,6,0 ()
+N 213/2 3/8 -1,4,0 ()
+N 855/8 1/8 -1,4,0 ()
+X 107/1 BarCheckEvent
+N 107/1 1/4 -1,5,0 ()
+N 429/4 3/8 -1,5,0 ()
+N 861/8 1/8 -1,5,0 ()
+X 431/4 BarCheckEvent
+N 431/4 1/8 0,1,0 ()
+S 863/8 1/8
+N 108/1 1/8 0,1,0 (BeamEvent-1)
+N 865/8 1/8 0,2,0 ()
+N 433/4 1/8 0,3,1/2 ()
+N 867/8 1/8 0,4,0 (BeamEvent1)
+X 217/2 BarCheckEvent
+N 217/2 1/8 0,5,0 (BeamEvent-1)
+N 869/8 1/8 0,6,0 ()
+N 435/4 1/8 1,0,1/2 ()
+N 871/8 1/8 0,5,0 ()
+N 109/1 1/8 0,6,0 ()
+N 873/8 1/8 1,0,1/2 (BeamEvent1)
+X 437/4 BarCheckEvent
+N 437/4 1/8 1,1,0 (BeamEvent-1)
+N 875/8 1/8 1,0,1/2 (BeamEvent1)
+N 219/2 1/8 0,6,0 (BeamEvent-1)
+N 877/8 1/8 0,5,0 (BeamEvent1)
+N 439/4 1/8 0,4,0 (BeamEvent-1)
+N 879/8 1/8 0,3,1/2 (BeamEvent1)
+X 110/1 BarCheckEvent
+N 110/1 1/8 0,2,0 (BeamEvent-1)
+N 881/8 1/8 0,1,0 (BeamEvent1)
+N 441/4 1/2 0,5,0 ()
+X 443/4 BarCheckEvent
+N 443/4 1/8 0,1,0 ()
+R 887/8 1/8
+R 111/1 1/4
+R 445/4 1/8
+N 891/8 1/8 0,1,0 ()
+X 223/2 BarCheckEvent
+N 223/2 1/16 0,0,1/2 (BeamEvent-1)
+N 1785/16 1/16 0,1,0 ()
+N 893/8 1/16 0,0,1/2 ()
+N 1787/16 1/16 -1,6,0 (BeamEvent1)
+N 447/4 1/16 -1,5,0 (BeamEvent-1 SlurEvent-1)
+N 1789/16 1/16 0,0,1/2 ()
+N 895/8 1/16 0,2,0 ()
+N 1791/16 1/16 0,4,0 (SlurEvent1 BeamEvent1)
+R 112/1 1/8
+N 897/8 1/8 -1,5,1/2 ()
+X 449/4 BarCheckEvent
+N 449/4 1/16 -1,6,0 (BeamEvent-1)
+N 1797/16 1/16 0,0,1/2 ()
+N 899/8 1/16 0,1,0 ()
+N 1799/16 1/16 -1,6,0 (BeamEvent1)
+N 225/2 1/16 -1,4,0 (BeamEvent-1 SlurEvent-1)
+N 1801/16 1/16 -1,6,0 ()
+N 901/8 1/16 0,1,0 ()
+N 1803/16 1/16 0,3,1/2 (SlurEvent1 BeamEvent1)
+R 451/4 1/8
+N 903/8 1/8 -1,4,1/2 ()
+X 113/1 BarCheckEvent
+N 113/1 1/16 -1,5,0 ()
+S 1809/16 1/16
+S 905/8 1/8
+S 453/4 1/2
+X 455/4 BarCheckEvent
+S 455/4 3/4
+X 229/2 BarCheckEvent
+S 229/2 3/4
+X 461/4 BarCheckEvent
+S 461/4 3/4
+X 116/1 BarCheckEvent
+S 116/1 3/4
+X 467/4 BarCheckEvent
+S 467/4 3/4
+X 235/2 BarCheckEvent
+S 235/2 3/4
+X 473/4 BarCheckEvent
+S 473/4 3/4
+X 119/1 BarCheckEvent
+S 119/1 3/4
+X 479/4 BarCheckEvent
+S 479/4 3/4
+X 241/2 BarCheckEvent
+S 241/2 3/4
+X 485/4 BarCheckEvent
+S 485/4 3/4
+X 122/1 BarCheckEvent
+S 122/1 3/4
+X 491/4 BarCheckEvent
+S 491/4 1/8
+N 983/8 1/16 0,5,0 (BeamEvent-1)
+N 1967/16 1/16 0,5,0 (BeamEvent1)
+N 123/1 1/16 0,5,0 ()
+S 1969/16 1/16
+S 985/8 1/8
+S 493/4 1/4
+X 247/2 BarCheckEvent
+S 247/2 1/8
+N 989/8 1/16 0,5,0 (BeamEvent-1)
+N 1979/16 1/16 0,5,0 (BeamEvent1)
+N 495/4 1/16 0,5,0 ()
+S 1981/16 1/16
+S 991/8 1/8
+S 124/1 1/4
+X 497/4 BarCheckEvent
+S 497/4 1/8
+N 995/8 1/16 0,5,0 (BeamEvent-1)
+N 1991/16 1/16 0,5,0 (BeamEvent1)
+N 249/2 1/16 0,5,0 ()
+S 1993/16 1/16
+S 997/8 1/8
+S 499/4 1/4
+X 125/1 BarCheckEvent
+S 125/1 1/8
+N 1001/8 1/16 0,5,0 (BeamEvent-1)
+N 2003/16 1/16 0,5,0 (BeamEvent1)
+N 501/4 1/16 0,5,0 ()
+S 2005/16 1/16
+S 1003/8 1/8
+S 251/2 1/4
+X 503/4 BarCheckEvent
+S 503/4 1/4
+S 126/1 1/16
+R 2017/16 1/16
+R 1009/8 1/16
+N 2019/16 1/16 1,1,0 ()
+N 505/4 1/16 1,1,0 (BeamEvent-1)
+N 2021/16 1/16 0,5,0 ()
+N 1011/8 1/16 0,5,0 ()
+N 2023/16 1/16 1,1,0 (BeamEvent1)
+X 253/2 BarCheckEvent
+N 253/2 1/16 1,0,1/2 ()
+S 2025/16 1/4
+R 2029/16 1/16
+R 1015/8 1/16
+N 2031/16 1/16 1,0,1/2 ()
+N 127/1 1/16 1,0,1/2 (BeamEvent-1)
+N 2033/16 1/16 0,5,0 ()
+N 1017/8 1/16 0,5,0 ()
+N 2035/16 1/16 1,0,1/2 (BeamEvent1)
+X 509/4 BarCheckEvent
+N 509/4 1/16 0,4,1/2 ()
+S 2037/16 1/4
+R 2041/16 1/16
+R 1021/8 1/16
+N 2043/16 1/16 0,6,0 ()
+N 511/4 1/16 0,6,0 (BeamEvent-1)
+N 2045/16 1/16 1,1,0 ()
+N 1023/8 1/16 1,1,0 ()
+N 2047/16 1/16 1,1,0 (BeamEvent1)
+X 128/1 BarCheckEvent
+N 128/1 1/16 1,0,1/2 ()
+S 2049/16 1/4
+N 2053/16 1/16 0,5,0 (BeamEvent-1)
+N 1027/8 1/16 0,5,0 ()
+N 2055/16 1/16 0,5,0 (BeamEvent1)
+N 257/2 1/16 0,6,0 (BeamEvent-1)
+N 2057/16 1/16 0,6,0 ()
+N 1029/8 1/16 1,0,1/2 ()
+N 2059/16 1/16 1,0,1/2 (BeamEvent1)
+X 515/4 BarCheckEvent
+R 515/4 1/16
+N 2061/16 1/16 0,1,0 (BeamEvent-1)
+N 1031/8 1/16 0,1,0 ()
+N 2063/16 1/16 0,1,0 (BeamEvent1)
+N 129/1 1/16 0,1,0 (BeamEvent-1)
+N 2065/16 1/16 0,5,0 ()
+N 1033/8 1/16 0,5,0 ()
+N 2067/16 1/16 0,5,0 (BeamEvent1)
+N 517/4 1/16 0,5,0 (BeamEvent-1)
+N 2069/16 1/16 0,4,0 ()
+N 1035/8 1/16 0,4,0 ()
+N 2071/16 1/16 0,4,0 (BeamEvent1)
+X 259/2 BarCheckEvent
+R 259/2 1/16
+N 2073/16 1/16 0,1,0 (BeamEvent-1)
+N 1037/8 1/16 0,1,0 ()
+N 2075/16 1/16 0,1,0 (BeamEvent1)
+N 519/4 1/16 0,1,0 ()
+N 2077/16 1/16 1,1,0 (BeamEvent-1)
+N 1039/8 1/16 1,1,0 ()
+N 2079/16 1/16 1,1,0 (BeamEvent1)
+N 130/1 1/16 1,2,0 (BeamEvent-1)
+N 2081/16 1/16 1,2,0 ()
+N 1041/8 1/16 1,3,1/2 ()
+N 2083/16 1/16 1,3,1/2 (BeamEvent1)
+X 521/4 BarCheckEvent
+S 521/4 1/16
+N 2085/16 1/16 0,1,0 (BeamEvent-1)
+N 1043/8 1/16 0,1,0 ()
+N 2087/16 1/16 0,1,0 (BeamEvent1)
+N 261/2 1/16 0,1,0 ()
+N 2089/16 1/16 1,4,0 (BeamEvent-1)
+N 1045/8 1/16 1,4,0 ()
+N 2091/16 1/16 1,4,0 (BeamEvent1)
+N 523/4 1/16 1,4,0 (BeamEvent-1)
+N 2093/16 1/16 1,3,1/2 ()
+N 1047/8 1/16 1,3,1/2 ()
+N 2095/16 1/16 1,3,1/2 (BeamEvent1)
+X 131/1 BarCheckEvent
+N 131/1 1/16 1,3,1/2 (BeamEvent-1)
+N 2097/16 1/16 1,2,0 ()
+N 1049/8 1/16 1,2,0 ()
+N 2099/16 1/16 1,2,0 (BeamEvent1)
+S 525/4 1/16
+N 2101/16 1/16 0,3,1/2 (BeamEvent-1)
+N 1051/8 1/16 0,3,1/2 ()
+N 2103/16 1/16 0,3,1/2 (BeamEvent1)
+N 263/2 1/16 0,4,0 (BeamEvent-1)
+N 2105/16 1/16 0,5,0 ()
+N 1053/8 1/16 0,5,0 ()
+N 2107/16 1/16 0,5,0 (BeamEvent1)
+X 527/4 BarCheckEvent
+N 527/4 1/4 0,1,0 ()
+S 132/1 1/2
+X 265/2 BarCheckEvent
+N 265/2 1/4 1,1,0 ()
+N 531/4 1/8 1,1,0 (BeamEvent-1 SlurEvent-1)
+N 1063/8 1/8 1,0,1/2 ()
+N 133/1 1/8 0,6,0 (SlurEvent1)
+N 1065/8 1/8 0,5,1/2 (BeamEvent1)
+X 533/4 BarCheckEvent
+N 533/4 1/4 0,6,0 ()
+N 267/2 1/8 0,6,0 (BeamEvent-1)
+N 1069/8 1/8 0,5,0 ()
+N 535/4 1/8 0,4,0 ()
+N 1071/8 1/8 0,3,1/2 (BeamEvent1)
+X 134/1 BarCheckEvent
+N 134/1 1/4 0,4,0 ()
+R 537/4 1/8
+N 1075/8 1/8 0,4,0 ()
+N 269/2 1/8 0,3,1/2 ()
+N 1077/8 1/8 0,2,0 ()
+X 539/4 BarCheckEvent
+N 539/4 1/8 0,1,0 (BeamEvent-1)
+N 1079/8 1/8 0,3,1/2 (BeamEvent1)
+N 135/1 1/8 0,6,0 (BeamEvent-1)
+N 1081/8 1/8 0,5,0 ()
+N 541/4 1/8 0,4,0 ()
+N 1083/8 1/8 0,3,1/2 (BeamEvent1)
+X 271/2 BarCheckEvent
+N 271/2 1/8 0,4,0 (BeamEvent-1)
+N 1085/8 1/8 0,2,0 (BeamEvent1)
+N 543/4 1/8 0,5,0 (BeamEvent-1)
+N 1087/8 1/8 0,4,0 ()
+N 136/1 1/8 0,3,1/2 ()
+N 1089/8 1/8 0,2,0 (BeamEvent1)
+X 545/4 BarCheckEvent
+N 545/4 1/8 0,3,1/2 ()
+N 1091/8 1/8 0,1,0 ()
+N 273/2 1/4 -1,4,0 ()
+R 547/4 1/4
+X 137/1 BarCheckEvent
+R 137/1 1/4
+N 549/4 1/2 -1,5,0 ()
+X 551/4 BarCheckEvent
+N 551/4 1/4 -1,5,0 ()
+N 138/1 3/8 0,1,0 ()
+N 1107/8 1/8 0,1,0 ()
+X 277/2 BarCheckEvent
+N 277/2 1/4 0,0,0 ()
+N 555/4 1/2 0,0,0 ()
+X 557/4 BarCheckEvent
+N 557/4 1/4 -1,6,0 ()
+N 279/2 1/2 0,2,0 ()
+X 140/1 BarCheckEvent
+N 140/1 1/4 -1,5,0 ()
+S 561/4 1/2
+X 563/4 BarCheckEvent
+N 563/4 1/4 0,1,0 ()
+N 141/1 3/8 0,1,0 ()
+N 1131/8 1/8 0,1,0 ()
+X 283/2 BarCheckEvent
+N 283/2 1/4 0,0,0 ()
+N 567/4 3/8 0,0,0 ()
+N 1137/8 1/8 0,0,0 ()
+X 569/4 BarCheckEvent
+N 569/4 1/4 -1,6,0 ()
+N 285/2 3/8 0,0,1/2 ()
+N 1143/8 1/8 0,0,1/2 ()
+X 143/1 BarCheckEvent
+N 143/1 1/4 0,1,0 ()
+N 573/4 1/4 -1,5,0 ()
+S 287/2 1/4
+X 575/4 BarCheckEvent
+N 575/4 1/8 0,3,1/2 ()
+N 1151/8 1/8 0,2,0 ()
+N 144/1 3/8 0,1,0 ()
+N 1155/8 1/8 0,1,0 ()
+X 289/2 BarCheckEvent
+N 289/2 1/4 0,2,0 ()
+N 579/4 3/8 0,3,1/2 ()
+N 1161/8 1/8 0,3,1/2 ()
+X 581/4 BarCheckEvent
+N 581/4 1/4 0,4,0 ()
+N 291/2 3/8 0,4,1/2 ()
+N 1167/8 1/8 0,4,1/2 ()
+X 146/1 BarCheckEvent
+N 146/1 1/4 0,5,0 ()
+N 585/4 1/2 0,5,0 ()
+X 587/4 BarCheckEvent
+N 587/4 1/4 0,1,0 ()
+N 147/1 3/8 0,1,0 ()
+N 1179/8 1/8 0,1,0 ()
+X 295/2 BarCheckEvent
+N 295/2 1/4 0,5,0 ()
+N 591/4 3/8 0,1,0 ()
+N 1185/8 1/8 0,1,0 ()
+X 593/4 BarCheckEvent
+N 593/4 1/4 0,4,0 ()
+N 297/2 3/8 0,4,1/2 ()
+N 1191/8 1/8 0,4,1/2 ()
+X 149/1 BarCheckEvent
+N 149/1 1/4 0,5,0 ()
+N 597/4 3/8 -1,5,0 ()
+N 1197/8 1/8 -1,5,0 ()
+X 599/4 BarCheckEvent
+N 599/4 1/4 0,1,0 ()
+N 150/1 1/4 0,1,0 ()
+N 601/4 1/4 0,0,1/2 ()
+X 301/2 BarCheckEvent
+N 301/2 1/4 -1,6,0 ()
+N 603/4 1/4 -1,6,0 ()
+N 151/1 1/4 -1,5,0 ()
+X 605/4 BarCheckEvent
+N 605/4 1/4 -1,4,0 ()
+N 303/2 1/4 -1,4,0 ()
+N 607/4 1/4 -1,4,0 ()
+X 152/1 BarCheckEvent
+N 152/1 1/4 -1,4,1/2 ()
+N 609/4 1/4 -1,5,0 ()
+N 305/2 1/4 -1,5,0 ()
+X 611/4 BarCheckEvent
+N 611/4 1/4 0,1,0 ()
+N 153/1 1/4 0,1,0 ()
+N 613/4 1/4 0,1,0 ()
+X 307/2 BarCheckEvent
+N 307/2 1/4 -1,4,0 ()
+N 615/4 1/4 -1,4,0 ()
+N 154/1 1/4 -1,4,1/2 ()
+X 617/4 BarCheckEvent
+N 617/4 1/4 -1,5,0 ()
+N 309/2 1/4 -1,5,0 ()
+N 619/4 1/4 -1,5,1/2 ()
+X 155/1 BarCheckEvent
+N 155/1 1/8 -1,6,0 ()
+N 1241/8 1/8 -1,4,0 ()
+N 621/4 1/2 -1,5,0 ()
+X 623/4 BarCheckEvent
+X 623/4 KeyChangeEvent
+N 623/4 1/4 0,1,0 ()
+N 156/1 1/2 0,1,0 ()
+X 313/2 BarCheckEvent
+N 313/2 1/4 0,0,0 ()
+S 627/4 1/4
+S 157/1 1/8
+N 1257/8 1/8 0,0,0 ()
+X 629/4 BarCheckEvent
+N 629/4 3/16 -1,6,-1/2 ()
+S 2519/16 1/16
+S 315/2 1/4
+S 631/4 1/8
+S 1263/8 1/8
+X 158/1 BarCheckEvent
+N 158/1 1/4 -1,5,0 ()
+S 633/4 1/4
+S 317/2 1/8
+N 1269/8 1/8 0,0,1/2 ()
+X 635/4 BarCheckEvent
+N 635/4 3/16 0,1,0 ()
+S 2543/16 1/16
+S 159/1 1/2
+X 319/2 BarCheckEvent
+N 319/2 3/16 -1,4,0 ()
+S 2555/16 1/16
+S 639/4 1/2
+X 641/4 BarCheckEvent
+N 641/4 3/16 -1,6,-1/2 ()
+S 2567/16 1/16
+S 321/2 1/2
+X 161/1 BarCheckEvent
+N 161/1 1/8 -1,5,0 (BeamEvent-1)
+N 1289/8 1/8 -1,4,0 (BeamEvent1)
+N 645/4 3/16 -1,5,0 ()
+S 2583/16 1/16
+S 323/2 1/4
+X 647/4 BarCheckEvent
+S 647/4 3/4
+X 325/2 BarCheckEvent
+S 325/2 3/4
+X 653/4 BarCheckEvent
+S 653/4 3/4
+X 164/1 BarCheckEvent
+S 164/1 3/4
+X 659/4 BarCheckEvent
+S 659/4 3/4
+X 331/2 BarCheckEvent
+S 331/2 3/4
+X 665/4 BarCheckEvent
+S 665/4 3/4
+X 167/1 BarCheckEvent
+S 167/1 3/4
+X 671/4 BarCheckEvent
+S 671/4 3/4
+X 337/2 BarCheckEvent
+S 337/2 3/4
+X 677/4 BarCheckEvent
+S 677/4 3/4
+X 170/1 BarCheckEvent
+S 170/1 3/4
+X 683/4 BarCheckEvent
+N 683/4 1/16 0,1,0 (BeamEvent-1)
+S 2733/16 1/16
+N 1367/8 1/16 0,5,0 (BeamEvent1)
+S 2735/16 1/16
+N 171/1 1/16 0,6,-1/2 (BeamEvent-1)
+S 2737/16 1/16
+N 1369/8 1/16 0,5,0 (BeamEvent1)
+S 2739/16 1/16
+N 685/4 1/16 0,4,0 (BeamEvent-1)
+S 2741/16 1/16
+N 1371/8 1/16 0,3,0 (BeamEvent1)
+S 2743/16 1/16
+X 343/2 BarCheckEvent
+N 343/2 1/16 0,0,0 (BeamEvent-1)
+S 2745/16 1/16
+N 1373/8 1/16 0,6,-1/2 (BeamEvent1)
+S 2747/16 1/16
+N 687/4 1/16 0,5,0 (BeamEvent-1)
+S 2749/16 1/16
+N 1375/8 1/16 0,4,0 (BeamEvent1)
+S 2751/16 1/16
+N 172/1 1/16 0,3,0 (BeamEvent-1)
+S 2753/16 1/16
+N 1377/8 1/16 0,2,0 (BeamEvent1)
+S 2755/16 1/16
+X 689/4 BarCheckEvent
+N 689/4 1/16 -1,6,-1/2 (BeamEvent-1)
+S 2757/16 1/16
+N 1379/8 1/16 0,5,0 (BeamEvent1)
+S 2759/16 1/16
+N 345/2 1/16 0,4,0 (BeamEvent-1)
+S 2761/16 1/16
+N 1381/8 1/16 0,3,0 (BeamEvent1)
+S 2763/16 1/16
+N 691/4 1/16 0,2,0 (BeamEvent-1)
+S 2765/16 1/16
+N 1383/8 1/16 0,1,0 (BeamEvent1)
+S 2767/16 1/16
+X 173/1 BarCheckEvent
+N 173/1 1/16 -1,5,0 (BeamEvent-1)
+S 2769/16 1/16
+N 1385/8 1/16 0,3,0 (BeamEvent1)
+S 2771/16 1/16
+N 693/4 1/16 0,4,0 (BeamEvent-1)
+S 2773/16 1/16
+N 1387/8 1/16 0,6,-1/2 (BeamEvent1)
+S 2775/16 1/16
+N 347/2 1/16 0,5,0 (BeamEvent-1)
+S 2777/16 1/16
+N 1389/8 1/16 0,4,0 (BeamEvent1)
+S 2779/16 1/16
+X 695/4 BarCheckEvent
+N 695/4 1/16 0,1,0 (BeamEvent-1)
+S 2781/16 1/16
+N 1391/8 1/16 0,5,0 (BeamEvent1)
+S 2783/16 1/16
+N 174/1 1/16 0,4,1/2 (BeamEvent-1)
+S 2785/16 1/16
+N 1393/8 1/16 0,4,0 (BeamEvent1)
+S 2787/16 1/16
+N 697/4 1/16 0,3,1/2 (BeamEvent-1)
+S 2789/16 1/16
+N 1395/8 1/16 0,3,0 (BeamEvent1)
+S 2791/16 1/16
+X 349/2 BarCheckEvent
+N 349/2 1/16 0,0,0 (BeamEvent-1)
+S 2793/16 1/16
+N 1397/8 1/16 0,4,0 (BeamEvent1)
+S 2795/16 1/16
+N 699/4 1/16 0,3,1/2 (BeamEvent-1)
+S 2797/16 1/16
+N 1399/8 1/16 0,3,0 (BeamEvent1)
+S 2799/16 1/16
+N 175/1 1/16 0,2,0 (BeamEvent-1)
+S 2801/16 1/16
+N 1401/8 1/16 0,2,-1/2 (BeamEvent1)
+S 2803/16 1/16
+X 701/4 BarCheckEvent
+N 701/4 1/16 -1,6,-1/2 (BeamEvent-1)
+S 2805/16 1/16
+N 1403/8 1/16 0,2,0 (BeamEvent1)
+S 2807/16 1/16
+N 351/2 1/16 0,3,0 (BeamEvent-1)
+S 2809/16 1/16
+N 1405/8 1/16 0,3,1/2 (BeamEvent1)
+S 2811/16 1/16
+N 703/4 1/16 0,4,0 (BeamEvent-1)
+S 2813/16 1/16
+N 1407/8 1/16 0,4,1/2 (BeamEvent1)
+S 2815/16 1/16
+X 176/1 BarCheckEvent
+C 176/1 1/16 (-1,5,0 0,5,0) (BeamEvent-1)
+S 2817/16 1/16
+C 1409/8 1/16 (-1,6,0 0,5,0) (BeamEvent1)
+S 2819/16 1/16
+C 705/4 1/16 (0,0,0 0,5,0) (BeamEvent-1)
+S 2821/16 1/16
+C 1411/8 1/16 (0,0,1/2 0,5,0) (BeamEvent1)
+S 2823/16 1/16
+C 353/2 1/16 (0,1,0 0,6,0) (BeamEvent-1)
+S 2825/16 1/16
+C 1413/8 1/16 (0,2,0 1,0,1/2) (BeamEvent1)
+S 2827/16 1/16
+X 707/4 BarCheckEvent
+C 707/4 1/16 (0,3,0 1,1,0) (BeamEvent-1)
+S 2829/16 1/16
+C 1415/8 1/16 (0,1,0 1,0,0) (BeamEvent1)
+S 2831/16 1/16
+C 177/1 1/16 (0,4,0 0,6,-1/2) (BeamEvent-1)
+S 2833/16 1/16
+C 1417/8 1/16 (0,3,0 0,6,-1/2) (BeamEvent1)
+S 2835/16 1/16
+C 709/4 1/16 (0,2,0 0,6,-1/2) (BeamEvent-1)
+S 2837/16 1/16
+C 1419/8 1/16 (0,1,0 0,6,-1/2) (BeamEvent1)
+S 2839/16 1/16
+X 355/2 BarCheckEvent
+C 355/2 1/16 (0,2,0 0,6,-1/2) (BeamEvent-1)
+S 2841/16 1/16
+C 1421/8 1/16 (0,0,0 0,6,-1/2) (BeamEvent1)
+S 2843/16 1/16
+C 711/4 1/16 (0,3,0 0,5,0) (BeamEvent-1)
+S 2845/16 1/16
+C 1423/8 1/16 (0,2,0 0,5,0) (BeamEvent1)
+S 2847/16 1/16
+C 178/1 1/16 (0,1,0 0,5,0) (BeamEvent-1)
+S 2849/16 1/16
+C 1425/8 1/16 (0,0,0 0,5,0) (BeamEvent1)
+S 2851/16 1/16
+X 713/4 BarCheckEvent
+C 713/4 1/16 (0,1,0 0,5,0) (BeamEvent-1)
+S 2853/16 1/16
+C 1427/8 1/16 (-1,6,0 0,5,0) (BeamEvent1)
+S 2855/16 1/16
+C 357/2 1/16 (0,2,0 0,4,0) (BeamEvent-1)
+S 2857/16 1/16
+C 1429/8 1/16 (0,1,0 0,4,0) (BeamEvent1)
+S 2859/16 1/16
+C 715/4 1/16 (0,0,1/2 0,4,0) (BeamEvent-1)
+S 2861/16 1/16
+C 1431/8 1/16 (-1,6,0 0,4,0) (BeamEvent1)
+S 2863/16 1/16
+X 179/1 BarCheckEvent
+C 179/1 1/16 (0,0,1/2 0,4,0) (BeamEvent-1)
+S 2865/16 1/16
+C 1433/8 1/16 (0,0,1/2 0,2,0) (BeamEvent1)
+S 2867/16 1/16
+C 717/4 1/16 (0,0,1/2 0,5,0) (BeamEvent-1)
+S 2869/16 1/16
+C 1435/8 1/16 (-1,5,0 0,4,0) (BeamEvent1)
+S 2871/16 1/16
+C 359/2 1/16 (-1,6,0 0,3,0) (BeamEvent-1)
+S 2873/16 1/16
+C 1437/8 1/16 (0,0,1/2 0,2,0) (BeamEvent1)
+S 2875/16 1/16
+X 719/4 BarCheckEvent
+N 719/4 1/16 0,1,0 ()
+S 2877/16 1/16
+S 1439/8 1/8
+S 180/1 1/2
+X 361/2 BarCheckEvent
+S 361/2 3/4
+X 725/4 BarCheckEvent
+S 725/4 3/4
+X 182/1 BarCheckEvent
+S 182/1 3/4
+X 731/4 BarCheckEvent
+S 731/4 3/4
+X 367/2 BarCheckEvent
+S 367/2 3/4
+X 737/4 BarCheckEvent
+S 737/4 3/4
+X 185/1 BarCheckEvent
+S 185/1 3/4
+X 743/4 BarCheckEvent
+S 743/4 1/4
+N 186/1 1/2 0,1,0 ()
+X 373/2 BarCheckEvent
+N 373/2 1/4 0,1,0 ()
+N 747/4 1/2 0,0,1/2 ()
+X 749/4 BarCheckEvent
+N 749/4 1/4 0,1,0 ()
+N 375/2 1/2 -1,6,-1/2 ()
+X 188/1 BarCheckEvent
+N 188/1 1/4 -1,4,0 ()
+N 753/4 1/4 -1,5,0 ()
+N 377/2 1/4 0,0,1/2 ()
+X 755/4 BarCheckEvent
+N 755/4 1/4 0,1,0 ()
+N 189/1 1/4 0,1,0 ()
+N 757/4 1/4 0,0,0 ()
+X 379/2 BarCheckEvent
+N 379/2 1/4 -1,6,-1/2 ()
+N 759/4 1/4 -1,5,0 ()
+N 190/1 1/4 -1,4,0 ()
+X 761/4 BarCheckEvent
+S 761/4 1/2
+N 763/4 1/4 0,1,0 ()
+X 191/1 BarCheckEvent
+N 191/1 1/4 -1,4,0 ()
+N 765/4 1/2 -1,5,0 ()
+X 767/4 BarCheckEvent
+N 767/4 3/4 0,1,0 ()
+X 385/2 BarCheckEvent

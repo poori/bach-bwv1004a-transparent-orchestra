@@ -1,0 +1,4 @@
+out/timeline.json
+out/samples.json
+out/*.wav
+__pycache__/

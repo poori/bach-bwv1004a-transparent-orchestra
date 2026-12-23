@@ -1,4 +1,34 @@
-# BWV 1004a: a Leipzig orchestral Chaconne
+# BWV 1004a: an orchestral Chaconne
+
+J. S. Bach's *Ciaccona* for solo violin, from the Partita in D minor, BWV 1004, imagined for
+a Leipzig orchestra of around 1730: flutes, oboes, bassoons, horns, trumpets, timpani and
+strings. Bach's violin line is kept whole, and the orchestra answers it, supports it and
+sings against it.
+
+## Current version: December 2026
+
+- **[Listen: orchestral mock-up, 14 minutes (MP3 download)](realization-2026-12/out/BWV1004a_mockup.mp3?raw=1)**
+- **[Read the conductor score (PDF, 15 pages)](realization-2026-12/out/bwv1004a.pdf)**
+- [How it is put together, bar by bar](realization-2026-12/README.md)
+
+Places to start:
+
+| Time | Bar | |
+| --- | --- | --- |
+| 6:25 | 126 | The theme's last outcry in D minor. Then the orchestra lets go, group by group |
+| 6:50 | 133 | The turn to D major: muted strings, with only the melody moving |
+| 10:35 | 201 | The D-major crown, with trumpets and drums |
+| 13:10 | 249 | The theme for the last time, fading to a bare D |
+
+The mock-up uses recorded orchestral samples, not live players. Orchestration by Claude
+(Anthropic) with the repository owner.
+
+Everything below describes the earlier realization by Codex (OpenAI), version 0.4. It is a
+different orchestration, kept here unchanged for comparison.
+
+---
+
+# Earlier realization (Codex, version 0.4)
 
 An experimental orchestral realization of J. S. Bach's *Ciaccona* from the
 Partita in D minor, BWV 1004.
@@ -9,7 +39,7 @@ ensemble is modestly modern, but the musical logic is Baroque: a continuous
 figured-bass foundation, recurring ripieno returns, functional wind doubling,
 and natural D brass reserved for the festive major-mode crown.
 
-## Listen
+## Listen to the earlier realization
 
 The recording can be streamed directly in the browser. The player below uses
 GitHub's raw file delivery, so visitors can listen without downloading or
@@ -17,10 +47,10 @@ opening the MP3 first.
 
 <audio controls preload="metadata" aria-label="Bach BWV 1004a current orchestral mock-up">
   <source src="https://raw.githubusercontent.com/poori/bach-bwv1004a-transparent-orchestra/main/audio/Bach_BWV1004a_Leipzig_orchestral_realization.mp3" type="audio/mpeg">
-  Your browser does not support inline audio. <a href="audio/Bach_BWV1004a_Leipzig_orchestral_realization.mp3?raw=1">Download the current mock-up</a>.
+  Your browser does not support inline audio. <a href="audio/Bach_BWV1004a_Leipzig_orchestral_realization.mp3?raw=1">Download the earlier mock-up</a>.
 </audio>
 
-[Open or download the current mock-up](audio/Bach_BWV1004a_Leipzig_orchestral_realization.mp3?raw=1)
+[Open or download the earlier mock-up](audio/Bach_BWV1004a_Leipzig_orchestral_realization.mp3?raw=1)
 · [Read the conductor score (LilyPond)](score/Bach_BWV1004a_Leipzig_orchestral_realization_LilyPond_conductor_score.pdf)
 · [Edit the LilyPond master](ly/)
 · [Open the generated MusicXML](score/Bach_BWV1004a_Leipzig_orchestral_realization.musicxml)
